@@ -1,0 +1,451 @@
+{
+  "thread_id": "sample-ambig-tx",
+  "generated_at": "2026-12-12T06:41:20.609407+00:00",
+  "role": "Software Engineer",
+  "location": "Austin, TX",
+  "summary": "Analysis of 71 deduplicated Software Engineer postings in Austin, TX shows active hiring across 63 employers. Median disclosed annual pay is 150,000 USD (middle 50%: 120,000\u2013171,675 USD) across 25 postings (35.2% disclosure). Top requested skills include Java, AWS, SQL.",
+  "insights": [
+    {
+      "finding": "71 relevant Software Engineer postings active across 63 employers.",
+      "confidence": "HIGH",
+      "supporting_postings": 71,
+      "evidence": "Collected sample of 71 deduplicated postings; top employer is Charles Schwab (5 postings).",
+      "caveat": "Represents collected API sample, not total addressable market volume."
+    },
+    {
+      "finding": "Median disclosed annual pay is 150,000 USD (middle 50%: 120,000\u2013171,675 USD) across 25 postings (35.2% disclosure).",
+      "confidence": "HIGH",
+      "supporting_postings": 25,
+      "evidence": "25 postings with verified employer-disclosed pay out of 71.",
+      "caveat": "Non-disclosing postings may skew toward senior or negotiated compensation."
+    },
+    {
+      "finding": "Java is the most requested capability (35.2% of postings).",
+      "confidence": "HIGH",
+      "supporting_postings": 25,
+      "evidence": "Appears in 25 of 71 postings; followed by AWS (32.4%), SQL (26.8%), Python (25.4%).",
+      "caveat": "Extracted from job titles and descriptions; counted once per posting."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "recommended_salary_band": "120,000 \u2013 171,675 USD / year (median 150,000)",
+    "top_skills_to_highlight": [
+      "Java",
+      "AWS",
+      "SQL",
+      "Python",
+      "REST APIs"
+    ],
+    "reasoning": "Lead with the top verified skills (Java, AWS, SQL) and anchor pay against the 25-posting compensation sample."
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "one_line_reason": "63 employers are actively competing across 71 recent postings, so clear pay and strong ad positioning matter."
+  },
+  "demand_metrics": {
+    "total_fetched": 100,
+    "duplicates_removed": 29,
+    "total_relevant": 71,
+    "unique_employers": 63,
+    "top_employers": [
+      {
+        "employer": "Charles Schwab",
+        "posting_count": 5,
+        "share_pct": 7.0
+      },
+      {
+        "employer": "Elastic",
+        "posting_count": 2,
+        "share_pct": 2.8
+      },
+      {
+        "employer": "Realtor.com",
+        "posting_count": 2,
+        "share_pct": 2.8
+      },
+      {
+        "employer": "Basepower",
+        "posting_count": 2,
+        "share_pct": 2.8
+      },
+      {
+        "employer": "Base Power Company",
+        "posting_count": 2,
+        "share_pct": 2.8
+      },
+      {
+        "employer": "Turing",
+        "posting_count": 1,
+        "share_pct": 1.4
+      },
+      {
+        "employer": "Fathom Management LLC",
+        "posting_count": 1,
+        "share_pct": 1.4
+      },
+      {
+        "employer": "PURVIEW",
+        "posting_count": 1,
+        "share_pct": 1.4
+      },
+      {
+        "employer": "PayPal",
+        "posting_count": 1,
+        "share_pct": 1.4
+      },
+      {
+        "employer": "Saragossa",
+        "posting_count": 1,
+        "share_pct": 1.4
+      }
+    ],
+    "top_3_concentration_pct": 12.7,
+    "recency_buckets": [
+      {
+        "label": "Last 24h",
+        "count": 6,
+        "share_pct": 8.5
+      },
+      {
+        "label": "2-7 days",
+        "count": 44,
+        "share_pct": 62.0
+      },
+      {
+        "label": "8-14 days",
+        "count": 13,
+        "share_pct": 18.3
+      },
+      {
+        "label": "15-30+ days",
+        "count": 8,
+        "share_pct": 11.3
+      }
+    ],
+    "daily_trend": [
+      {
+        "date": "2026-11-12",
+        "count": 1
+      },
+      {
+        "date": "2026-11-13",
+        "count": 1
+      },
+      {
+        "date": "2026-11-14",
+        "count": 1
+      },
+      {
+        "date": "2026-11-17",
+        "count": 1
+      },
+      {
+        "date": "2026-11-18",
+        "count": 1
+      },
+      {
+        "date": "2026-11-19",
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
+        "count": 1
+      },
+      {
+        "date": "2026-11-26",
+        "count": 1
+      },
+      {
+        "date": "2026-11-29",
+        "count": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 2
+      },
+      {
+        "date": "2026-12-02",
+        "count": 3
+      },
+      {
+        "date": "2026-12-03",
+        "count": 2
+      },
+      {
+        "date": "2026-12-04",
+        "count": 5
+      },
+      {
+        "date": "2026-12-05",
+        "count": 2
+      },
+      {
+        "date": "2026-12-06",
+        "count": 3
+      },
+      {
+        "date": "2026-12-07",
+        "count": 7
+      },
+      {
+        "date": "2026-12-08",
+        "count": 9
+      },
+      {
+        "date": "2026-12-09",
+        "count": 7
+      },
+      {
+        "date": "2026-12-10",
+        "count": 16
+      },
+      {
+        "date": "2026-12-11",
+        "count": 3
+      },
+      {
+        "date": "2026-12-12",
+        "count": 3
+      }
+    ],
+    "work_mode_breakdown": {
+      "remote": 8,
+      "unspecified": 37,
+      "hybrid": 18,
+      "onsite": 8
+    },
+    "sample_note": "Counts reflect deduplicated relevant postings collected in this search sample, not the entire job market."
+  },
+  "salary_metrics": {
+    "target_currency": "USD",
+    "period": "annual",
+    "disclosed_count": 25,
+    "disclosure_rate_pct": 35.2,
+    "predicted_excluded_count": 0,
+    "min_salary": 76400.0,
+    "max_salary": 300000.0,
+    "median_salary": 150000.0,
+    "p25_salary": 120000.0,
+    "p75_salary": 171675.0,
+    "middle_50_range": [
+      120000.0,
+      171675.0
+    ],
+    "distribution_buckets": [
+      {
+        "range": "103,200 - 127,560",
+        "min": 103200.0,
+        "max": 127560.0,
+        "count": 7
+      },
+      {
+        "range": "127,560 - 151,920",
+        "min": 127560.0,
+        "max": 151920.0,
+        "count": 8
+      },
+      {
+        "range": "151,920 - 176,280",
+        "min": 151920.0,
+        "max": 176280.0,
+        "count": 7
+      },
+      {
+        "range": "176,280 - 200,640",
+        "min": 176280.0,
+        "max": 200640.0,
+        "count": 0
+      },
+      {
+        "range": "200,640 - 225,000",
+        "min": 200640.0,
+        "max": 225000.0,
+        "count": 3
+      }
+    ],
+    "conversion_assumptions": [
+      "All valid salaries standardized to annual USD before computing percentiles."
+    ],
+    "has_sufficient_data": true
+  },
+  "top_skills": [
+    {
+      "skill": "Java",
+      "category": "Backend",
+      "posting_count": 25,
+      "percentage": 35.2
+    },
+    {
+      "skill": "AWS",
+      "category": "Cloud & DevOps",
+      "posting_count": 23,
+      "percentage": 32.4
+    },
+    {
+      "skill": "SQL",
+      "category": "Data & Databases",
+      "posting_count": 19,
+      "percentage": 26.8
+    },
+    {
+      "skill": "Python",
+      "category": "Programming",
+      "posting_count": 18,
+      "percentage": 25.4
+    },
+    {
+      "skill": "REST APIs",
+      "category": "Backend",
+      "posting_count": 18,
+      "percentage": 25.4
+    },
+    {
+      "skill": "CI/CD",
+      "category": "Cloud & DevOps",
+      "posting_count": 18,
+      "percentage": 25.4
+    },
+    {
+      "skill": "GCP",
+      "category": "Cloud & DevOps",
+      "posting_count": 18,
+      "percentage": 25.4
+    },
+    {
+      "skill": "TypeScript",
+      "category": "Frontend & Web",
+      "posting_count": 18,
+      "percentage": 25.4
+    },
+    {
+      "skill": "JavaScript",
+      "category": "Frontend & Web",
+      "posting_count": 16,
+      "percentage": 22.5
+    },
+    {
+      "skill": "Azure",
+      "category": "Cloud & DevOps",
+      "posting_count": 16,
+      "percentage": 22.5
+    },
+    {
+      "skill": "LLMs / GenAI",
+      "category": "AI & ML",
+      "posting_count": 15,
+      "percentage": 21.1
+    },
+    {
+      "skill": "React",
+      "category": "Frontend & Web",
+      "posting_count": 14,
+      "percentage": 19.7
+    },
+    {
+      "skill": "Spring Boot",
+      "category": "Backend",
+      "posting_count": 14,
+      "percentage": 19.7
+    },
+    {
+      "skill": "Agile / Scrum",
+      "category": "Engineering Practices",
+      "posting_count": 13,
+      "percentage": 18.3
+    },
+    {
+      "skill": "Kubernetes",
+      "category": "Cloud & DevOps",
+      "posting_count": 13,
+      "percentage": 18.3
+    },
+    {
+      "skill": "Machine Learning",
+      "category": "AI & ML",
+      "posting_count": 12,
+      "percentage": 16.9
+    },
+    {
+      "skill": "C#",
+      "category": "Backend",
+      "posting_count": 11,
+      "percentage": 15.5
+    },
+    {
+      "skill": "Git",
+      "category": "Engineering Practices",
+      "posting_count": 11,
+      "percentage": 15.5
+    },
+    {
+      "skill": "PostgreSQL",
+      "category": "Data & Databases",
+      "posting_count": 11,
+      "percentage": 15.5
+    },
+    {
+      "skill": "Apache Kafka",
+      "category": "Data Engineering",
+      "posting_count": 10,
+      "percentage": 14.1
+    }
+  ],
+  "run_notes": {
+    "original_request": "Find Engineer jobs in Texas.",
+    "clarification_questions": [
+      "Which specific discipline or specialization do you mean for 'Engineer'?",
+      "Should we target a specific city or the entire 'Texas' region?",
+      "What seniority level and work mode should we prioritize?"
+    ],
+    "clarification_answers": {
+      "role_discipline": "Software Engineer",
+      "location_scope": "Austin, TX",
+      "seniority_and_mode": "Mid-level (3-5 yrs), Hybrid"
+    },
+    "search_plan": {
+      "title_variants": [
+        "Software Engineer",
+        "Software Developer",
+        "Backend Engineer",
+        "Full Stack Engineer"
+      ],
+      "location": "Austin, TX",
+      "country_code": "us",
+      "date_range_days": 30,
+      "target_postings": 100,
+      "keywords": [
+        "Software",
+        "Engineer"
+      ],
+      "remote_only": false,
+      "rationale": "Targeting 4 title variants in 'Austin, TX' (country=US) over the past 30 days."
+    },
+    "search_modifications": [
+      "Refined role to 'Software Engineer'.",
+      "Refined location to 'Austin, TX'.",
+      "Applied seniority/work-mode clarification: 'Mid-level (3-5 yrs), Hybrid'."
+    ],
+    "postings_fetched": 100,
+    "duplicates_removed": 29,
+    "relevant_postings_analysed": 71,
+    "search_attempts": 1,
+    "data_sources": [
+      "serpapi_google_jobs"
+    ],
+    "assumptions": [
+      "All valid salaries standardized to annual USD before computing percentiles."
+    ],
+    "data_limitations": [
+      "Analysis reflects active postings collected via public job APIs during this run, not total market demand.",
+      "Only 35.2% of postings disclosed employer-specified pay; non-disclosing roles may differ."
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "confidence_thresholds": {
+    "HIGH": ">= 25 supporting postings with consistent evidence",
+    "MEDIUM": "8-24 supporting postings",
+    "LOW": "< 8 supporting postings (directional only)"
+  }
+}

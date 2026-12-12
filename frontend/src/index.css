@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ts-purple: #5546c7;
+  --ts-violet: #40338f;
+  --ts-lavender: #efedfa;
+  --ts-bg: #f7f5ff;
+  --ts-white: #ffffff;
+  --ts-ink: #242238;
+  --ts-muted: #77758b;
+  --ts-border: #e9e7f1;
+  --ts-teal: #17a897;
+}
+
+html,
+body {
+  overflow-x: clip;
+  background-color: var(--ts-bg);
+  color: var(--ts-ink);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* Crisp, immediate keyboard focus outline */
+:focus-visible {
+  outline: 2px solid var(--ts-purple);
+  outline-offset: 2px;
+}
+
+/* Show validation error state only after user interaction */
+input:user-invalid,
+textarea:user-invalid,
+select:user-invalid {
+  border-color: #dc2626;
+}
+
+/* Visually hidden helper for screen reader live regions */
+.sr-status {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
+/* Sortable & responsive evidence table */
+.evidence-table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(640px, 72vh);
+  container-type: inline-size;
+}
+
+.evidence-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  min-inline-size: 720px;
+}
+
+.evidence-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+
+.evidence-table th[aria-sort] button {
+  color: var(--ts-purple);
+}
+
+/* Mobile navigation dialog drawer */
+dialog.nav-drawer {
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  max-width: none;
+  max-height: none;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+}
+
+dialog.nav-drawer::backdrop {
+  background: rgba(36, 34, 56, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
